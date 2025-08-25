@@ -1,0 +1,60 @@
+body {
+   color: white;
+   background: rgb(0, 0, 0);
+   margin: 0px;
+   font-family: "Roboto Condensed", sans-serif;
+   margin-bottom: 100px;
+}
+
+header {
+   margin: 20px;
+   font-size: 32px;
+   color: rgb(202, 154, 91);
+}
+
+.chamada {
+   background:rgb(194, 177, 155);
+   padding-bottom: 80px;
+   padding-top: 80px;
+   display: flex;
+   justify-content: center;
+}
+
+.chamada-texto {
+   margin-right: 5%;
+}
+
+h1 {
+   font-size: 60px;
+}
+
+p {
+   font-size: 20px;
+}
+
+.categoria-videos {
+   display: flex;
+   overflow-x: auto;
+   gap: 9px;
+
+}
+
+.categoria {
+   padding-left: 20px;
+   padding-right: 20px;
+   margin-top: 50px;
+}
+
+.categoria-videos img {
+   opacity: 0.5;
+   height: 200px;
+}
+
+.categoria-videos img:hover {
+   opacity: 1.0;
+   border: solid 4px rgb(255, 75, 213);
+}
+
+.categoria h2 {
+   color: rgb(202, 154, 91);
+}
